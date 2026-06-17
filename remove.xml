@@ -18,8 +18,6 @@
   <remove-project name="device/generic/arm64" />
   <remove-project name="device/generic/armv7-a-neon" />
   <remove-project name="device/generic/art" />
-  <remove-project name="device/generic/car" />
-  <remove-project name="device/generic/trusty" />
   <remove-project name="device/generic/x86" />
   <remove-project name="device/generic/x86_64" />
   <remove-project name="device/google_car" />
@@ -29,7 +27,6 @@
   <remove-project name="device/linaro/dragonboard-kernel" />
   <remove-project name="device/linaro/hikey" />
   <remove-project name="device/linaro/hikey-kernel" />
-  <remove-project name="device/sample" />
 
   <!-- External -->
   <remove-project name="platform/external/gptfdisk" />
@@ -49,6 +46,9 @@
   <remove-project name="platform/hardware/nxp/nfc" />
   <remove-project name="platform/hardware/qcom/wlan" />
 
+  <!-- Kernel -->
+  <remove-project name="kernel/configs" />
+
   <!-- Packages -->
   <remove-project name="platform/packages/apps/Browser2" />
   <remove-project name="platform/packages/apps/Calendar" />
@@ -64,7 +64,6 @@
   <remove-project name="platform/packages/apps/WallpaperPicker2" />
   <remove-project name="platform/packages/apps/QuickSearchBox" />
   <remove-project name="platform/packages/modules/Bluetooth" />
-  <!--remove-project name="platform/packages/modules/Connectivity" /-->
 
   <!-- Platfrom Testing -->
   <remove-project name="platform/platform_testing" />
@@ -77,8 +76,10 @@
   <remove-project name="platform/bootable/recovery" />
 
   <!-- System -->
+  <remove-project name="platform/system/fs/fs_mgr" />
   <remove-project name="platform/system/libhidl" />
   <remove-project name="platform/system/media" />
+  <remove-project name="platform/system/memory/libion" />
   <remove-project name="platform/system/sepolicy" />
   <remove-project name="platform/system/core" />
 
